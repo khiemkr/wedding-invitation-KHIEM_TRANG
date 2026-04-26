@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fjalla+One&family=Playwrite+DE+SAS:wght@100..400&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      /* background: linear-gradient(to right, #ffe6e6, #fff); */
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    h1,h4{
+      color: #dedb1a;
+      font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    }
+    h2,h5{
+      font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    }
+    h3{
+      font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    }
+    p{
+      margin: 0;
+      font-size: 15px;
+      letter-spacing: -0.5px;
+      font-weight: 600;
+      font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    }
+    .wrap{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .cover{
+        height: 300px;
+        max-width: 500px;
+        background: url(./img/BAO00779.JPG) no-repeat;
+        background-size: cover;
+    }
+    .information{
+        display: flex;
+        justify-content: space-between;
+    }
+    .wrapimginformation{
+        display: flex;
+        justify-content: space-between;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+    .imginformationcd{
+        width: 180px;
+        height: 250px;
+        background: url(./img/BAO00094.JPG);
+        background-size: cover;
+    }
+    .imginformationcr{
+        width: 180px;
+        height: 250px;
+        background: url(./img/BAO01965.JPG);
+        background-size: cover;
+    }
+    .topname{
+        text-align: center;
+        color: #dedb1a;
+      font-size: 25px;
+      font-weight: 500;
+      font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    }
+    .wraptopname{
+        margin-bottom: 120px;
+    }
+    .wrapimgdate{
+       display: flex;
+       justify-content: center;
+       align-items: center;
+    }
+    .imgdate{
+        width: 300px;
+        height: 400px;
+        border-top-left-radius: 150px;
+        border-top-right-radius: 150px;
+        background: url(./img/BAO00814.JPG);
+        background-size: cover;
+    }
+    .inforparty{
+        background-color: white;
+        /* box-shadow: 5px 5px 5px 0px rgb(205, 202, 202); */
+        border-radius: 20px;
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+    .wrapinfordatewedding{
+      display: flex;
+      justify-content: space-between;
+    }
+    .infordatepartycr{
+      display: flex;
+      justify-content: space-between;
+    }
+    .imginfordatepartycr{
+      width: 250px;
+      background: url(./img/BAO00764.JPG);
+      background-size: cover;
+    }
+    .imginfordatepartycd{
+      width: 250px;
+      background: url(./img/BAO01362.JPG);
+      background-size: cover;
+    }
+    .card {
+      background: linear-gradient(to bottom, #ecea99, #fff);
+      max-width: 500px;
+      border-top-left-radius: 300px;
+      border-top-right-radius: 300px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      margin-top: -80px;
+    }
+    #countdown{
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    text-align: center;
+    color: #333;
+    margin-top: 20px;
+    background-color: #dbde1a;
+    }
+    .wrapcoundount{
+      display: flex;
+      justify-content: space-between;
+      /* position: absolute; */
+      /* margin: 0 20px 0 20px; */
+    }
+    #countdownday{
+      width: 45px;
+      height: 45px;
+      border-radius: 12px;
+      background-color: #dbde1a;
+      color: #333;
+      font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+      font-weight: 600;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+
+    }
+    #countdownhouer{
+      width: 45px;
+      height: 45px;
+      border-radius: 12px;
+      background-color: #dbde1a;
+      color: #333;
+      font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+      font-weight: 600;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+
+    }
+    #countdownminues{
+      width: 45px;
+      height: 45px;
+      border-radius: 12px;
+      background-color: #dbde1a;
+      color: #333;
+      font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+      font-weight: 600;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+
+    }
+    #countdownsecon{
+      width: 45px;
+      height: 45px;
+      border-radius: 12px;
+      background-color: #dbde1a;
+      color: #333;
+      font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+      font-weight: 600;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+
+    }
+    .heart {
+      position: absolute;
+      color: red;
+      animation: float 5s infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); opacity: 1; }
+      100% { transform: translateY(-500px); opacity: 0; }
+    }
+
+    .names {
+      font-size: 24px;
+      margin: 20px 0;
+      color: #333;
+    }
+
+    .date {
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+
+    button {
+      background: #dedb1a;
+      font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #b02555;
+    }
+
+    .hidden {
+      display: none;
+      margin-top: 15px;
+      color: #555;
+    }
+  </style>
+<body>
+    <div class="wrap">
+      <div style="max-width: 500px;">
+        <div class="cover">
+          <div class="wraptopname">
+              <div class="topname">KHIÊM - TRANG</div>
+              <div class="topname">WE GOT MARRIED</div>
+              <div class="topname">05-07-2026</div>
+          </div>
+          <div class="card">
+            <div style="padding: 20px;">
+              <h3>NGÀY CHUNG ĐÔI</h3>
+              <div class="information">
+                  <div>
+                      <p class="infortext">NHÀ TRAI</p>
+                      <p>Ông: TRƯƠNG QUỐC HÙNG</p>
+                      <p>Bà: TÔ THỊ SỮA</p>
+                      <p>Ấp Ninh Hòa, xã Ninh Quới,tỉnh Cà Mau</p>
+                  </div>
+                  <div>
+                      <p>NHÀ GÁI</p>
+                      <p>Ông: HOÀNG MINH MẠNH</p>
+                      <p>Bà: NGUYỄN THỊ MINH</p>
+                      <p>Khóm 1, phường Bạc Liêu, tỉnh Cà Mau</p>
+                  </div>
+              </div>
+              <h1>TRÂN TRỌNG KÍNH MỜI</h1>
+              <P>Bạn cùng gia đình</P>
+              <p>Tham dự tiệc cưới chúng mình</p>
+            </div>
+              
+              <div class="wrapimginformation">
+                  <div class="imginformationcr"></div>
+                  <div class="imginformationcd"></div>
+              </div>
+              <h1>GROONBRIDE</h1>
+              <h3>KHIÊM TRƯƠNG  ❤️  TRANG HOÀNG</h3>
+              <h1>L.O.V.E</h1>
+              <div class="wrapimgdate">
+                  <div class="imgdate"></div>
+              </div>
+              <h3>THƯ MỜI TIỆC CƯỚI</h3>
+              <div class="inforparty">
+                  <br>
+                  <h2 style="margin: 6px;">TIỆC CƯỚI NHÀ TRAI</h2>
+                  <h4 style="margin: 6px;">CHỦ NHẬT - 14:00</h4>
+                  <h3 style="margin: 6px;">05.07.2026</h3>
+                  <h5 style="margin: 6px;">Tức ngày 21 tháng 5 năm Bính Ngọ</h5>
+                  <h2 style="margin: 6px;">TẠI TƯ GIA</h2>
+                  <h4 style="margin: 6px;">Ấp Ninh Hòa,xã Ninh Quới, tỉnh Cà Mau</h4>
+                  <button style="margin-bottom: 20px; margin-top: 12px;">Xem chỉ đường</button>
+              </div>
+              <br>
+              <div class="inforparty">
+                <br>
+                <h2 style="margin: 6px;">TIỆC CƯỚI NHÀ GÁI</h2>
+                <h4 style="margin: 6px;">THỨ BẢY - 11:00</h4>
+                <h3 style="margin: 6px;">04.07.2026</h3>
+                <h5 style="margin: 6px;">Tức ngày 20 tháng 5 năm Bính Ngọ</h5>
+                <h2 style="margin: 6px;">TẠI NHÀ HÀNG DIAMOND</h2>
+                <h4 style="margin: 6px;">Trần Huỳnh, phường Bạc Liêu, tỉnh Cà Mau</h4>
+                  <button style="margin-bottom: 20px; margin-top: 12px;">Xem chỉ đường</button>
+              </div>
+              <div>
+                <h1 style="margin: 8px;">WE GOT MARRIED</h1>
+                <h2 style="margin: 8px;">LỄ THÀNH HÔN</h2>
+                <h1 style="margin: 8px;">CHỦ NHẬT</h1>
+                <div class="wrapinfordatewedding">
+                  <div style="margin-top: 8px;">
+                    <hr style="border: 1px solid #dbde1a;">
+                    <h3 style="padding-left: 10px; padding-right: 10px;">THÁNG 7</h3>
+                    <hr style="border: 1px solid #dbde1a;">
+                  </div>
+                  <h1 style="font-size: 80px; margin: 0;">05</h1>
+                  <div style="margin-top: 8px;">
+                    <hr style="border: 1px solid #dbde1a;">
+                    <h3 style="padding-left: 10px; padding-right: 10px;">NĂM 2026</h3>
+                    <hr style="border: 1px solid #dbde1a;">
+                  </div>
+                </div>
+                <h1 style="margin: 8px;">09:00</h1>
+                <h3 style="margin: 8px;">Nhằm ngày 21 tháng 5 năm Bính Ngọ</h3>
+              </div>
+              <div class="wrapinfordatepartycr">
+                <div class="infordatepartycr">
+                  <div class="imginfordatepartycr"></div>
+                  <div>
+                    <h3 style="margin:0">Địa chỉ:</h3>
+                    <h3 style="margin:0">TƯ GIA NHÀ TRAI</h3>
+                    <h5 style="margin:0">Ấp Ninh Hòa, xã Ninh Quới, tỉnh Cà Mau</h5>
+                    <div>
+                      <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d1103.947765277823!2d105.5395494814125!3d9.511776120980711!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1svi!2s!4v1777190866568!5m2!1svi!2s" width="180" height="150" style="border:1px solid black;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    <div class="wrapcoundount">
+                      <div id="countdownday"></div>
+                      <div id="countdownhouer"></div>
+                      <div id="countdownminues"> </div>
+                      <div id="countdownsecon"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div>
+                <br>
+                <br>
+                <h2 style="margin: 8px;">LỄ VU QUY</h2>
+                <h1 style="margin: 8px;">THỨ BẢY</h1>
+                <div class="wrapinfordatewedding">
+                  <div style="margin-top: 8px;">
+                    <hr style="border: 1px solid #dbde1a;">
+                    <h3 style="padding-left: 10px; padding-right: 10px;">THÁNG 7</h3>
+                    <hr style="border: 1px solid #dbde1a;">
+                  </div>
+                  <h1 style="font-size: 80px; margin: 0;">04</h1>
+                  <div style="margin-top: 8px;">
+                    <hr style="border: 1px solid #dbde1a;">
+                    <h3 style="padding-left: 10px; padding-right: 10px;">NĂM 2026</h3>
+                    <hr style="border: 1px solid #dbde1a;">
+                  </div>
+                </div>
+                <h1 style="margin: 8px;">11:00</h1>
+                <h3 style="margin: 8px;">Nhằm ngày 20 tháng 5 năm Bính Ngọ</h3>
+              </div>
+              <div class="wrapinfordatepartycr">
+                <div class="infordatepartycr">
+                  <div>
+                    <h3 style="margin: 0;">Địa chỉ:</h3>
+                    <h3 style="margin: 0;">TẠI NHÀ HÀNG DIAMOND</h3>
+                    <h5 style="margin: 0;">Trần Huỳnh, phường Bạc Liêu, tỉnh Cà Mau</h5>
+                    <div>
+                      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d771.5900310851773!2d105.71937333341401!3d9.292604398425782!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31a1096f0406f23b%3A0x6da85436e697f49f!2zS2jDoWNoIHPhuqFuIERpYW1vbmQgQuG6oWMgTGnDqnU!5e1!3m2!1svi!2s!4v1777196709292!5m2!1svi!2s" width="180" height="150" style="border:1px solid black;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    <div class="wrapcoundount">
+                      <div id="countdownday"> </div>
+                      <div id="countdownhouer"></div>
+                      <div id="countdownminues"> </div>
+                      <div id="countdownsecon"></div>
+                    </div>
+                  </div>
+                  <div class="imginfordatepartycr"></div>
+                </div>
+              </div>
+        </div>
+      </div>
+      </div>
+      
+    </div>
+   
+
+
+
+
+
+
+
+
+    <!-- <button onclick="showMessage()">Xem lời mời</button> -->
+<!-- 
+    <div id="message" class="hidden">
+      Trân trọng kính mời bạn đến dự lễ cưới của chúng tôi!
+    </div> -->
+  <script>
+    // function showMessage() {
+    //   document.getElementById('message').style.display = 'block';
+    // }
+
+    // function createHeart() {
+    //   const heart = document.createElement('div');
+    //   heart.classList.add('heart');
+    //   heart.innerHTML = '❤️';
+    //   heart.style.left = Math.random() * 100 + 'vw';
+    //   heart.style.fontSize = Math.random() * 20 + 10 + 'px';
+    //   document.body.appendChild(heart);
+
+    //   setTimeout(() => {
+    //     heart.remove();
+    //   }, 5000);
+    // }
+
+    // setInterval(createHeart, 300);
+  // Thiết lập thời gian đích (ví dụ: ngày 31/12/2025)
+  const targetDate = new Date("Jul 05, 2026 23:59:59").getTime();
+
+  // Cập nhật đếm ngược mỗi 1 giây
+  const timer = setInterval(function() {
+    const now = new Date().getTime();
+    const distance = targetDate - now;
+
+    // Tính toán ngày, giờ, phút, giây
+    const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+    const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+    // Hiển thị kết quả
+    // document.getElementById("countdown").innerHTML = 
+    //   days + " ngày " + hours + " giờ " + minutes + " phút " + seconds + " giây ";
+    document.getElementById("countdownday").innerHTML =
+      days + "<br>" + "Ngày";
+    document.getElementById("countdownhouer").innerHTML = 
+      hours + "<br>" + "Giờ";
+      document.getElementById("countdownminues").innerHTML = 
+      hours + "<br>" + "Phút";
+      document.getElementById("countdownsecon").innerHTML = 
+      seconds + "<br>" + "Giây";
+
+    // Nếu đếm ngược về 0, hiển thị thông báo
+    if (distance < 0) {
+      clearInterval(timer);
+      document.getElementById("countdown").innerHTML = "ĐÃ HẾT GIỜ!";
+    }
+  }, 1000);
+  </script>
+</body>
+</html>
